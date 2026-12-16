@@ -72,7 +72,7 @@
 
     @keyframes waveMove {
       0%, 100% { transform: translateX(0px); }
-      50% { transform: translateX(-25px); }
+      50% { transform: translateX(-22px); }
     }
     .animate-wave-slow {
       animation: waveMove 9s ease-in-out infinite;
@@ -449,16 +449,19 @@
 
     </div>
 
-    <!-- MAR DE FONDO EN CAPAS (Transición acuática suave de regreso a la luz) -->
-    <div class="relative w-full h-36 sm:h-48 mt-14 overflow-hidden">
-      <svg class="absolute bottom-0 w-[115%] -left-[7%] h-36 sm:h-48 text-sky-900/70 animate-wave-slow" viewBox="0 0 1440 160" preserveAspectRatio="none" fill="currentColor">
-        <path d="M0,45 C320,130 520,-10 820,65 C1100,135 1280,20 1440,55 L1440,160 L0,160 Z"/>
+    <!-- MAR DE FONDO EN CAPAS (Todas las olas ancladas abajo sin franjas rectas) -->
+    <div class="relative w-full h-40 sm:h-52 mt-16 overflow-hidden">
+      <!-- Ola profunda trasera -->
+      <svg class="absolute bottom-0 w-[115%] -left-[7%] h-36 sm:h-48 text-sky-900/75 animate-wave-slow" viewBox="0 0 1440 160" preserveAspectRatio="none" fill="currentColor">
+        <path d="M0,40 C320,120 520,-15 820,55 C1100,125 1280,15 1440,50 L1440,160 L0,160 Z"/>
       </svg>
-      <svg class="absolute bottom-0 w-[115%] -left-[7%] h-28 sm:h-36 text-teal-700/60 animate-wave-fast" viewBox="0 0 1440 160" preserveAspectRatio="none" fill="currentColor">
-        <path d="M0,75 C280,10 580,140 900,65 C1160,10 1320,90 1440,70 L1440,160 L0,160 Z"/>
+      <!-- Ola turquesa intermedia -->
+      <svg class="absolute bottom-0 w-[115%] -left-[7%] h-32 sm:h-40 text-teal-800/75 animate-wave-fast" viewBox="0 0 1440 160" preserveAspectRatio="none" fill="currentColor">
+        <path d="M0,65 C280,5 580,130 900,55 C1160,5 1320,85 1440,65 L1440,160 L0,160 Z"/>
       </svg>
-      <svg class="relative w-full h-20 sm:h-28 text-sand mt-16 block" viewBox="0 0 1440 100" preserveAspectRatio="none" fill="currentColor">
-        <path d="M0,45 C360,105 540,-5 780,50 C1020,105 1240,15 1440,55 L1440,100 L0,100 Z"/>
+      <!-- Ola de espuma color arena anclada al fondo -->
+      <svg class="absolute bottom-0 w-[115%] -left-[7%] h-24 sm:h-32 text-sand animate-wave-slow" viewBox="0 0 1440 120" preserveAspectRatio="none" fill="currentColor">
+        <path d="M0,55 C360,115 540,-10 780,55 C1020,115 1240,10 1440,55 L1440,120 L0,120 Z"/>
       </svg>
     </div>
   </section>
