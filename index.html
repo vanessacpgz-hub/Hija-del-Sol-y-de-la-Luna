@@ -40,16 +40,16 @@
       filter: drop-shadow(0px 2px 4px rgba(179, 135, 40, 0.25));
     }
 
-    /* Fondo estrellado místico con transición desvanecida arriba y abajo */
+    /* Fondo estrellado místico continuo sin cortes */
     .starry-cosmos {
       background-color: #071624;
       background-image: 
-        radial-gradient(white, rgba(255,255,255,.25) 2px, transparent 4px),
-        radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 3px),
-        radial-gradient(circle at 80% 15%, rgba(251, 191, 36, 0.14), transparent 45%),
-        radial-gradient(circle at 20% 85%, rgba(14, 165, 233, 0.22), transparent 55%);
-      background-size: 350px 350px, 210px 210px, 100% 100%, 100% 100%;
-      background-position: 0 0, 40px 60px, center, center;
+        radial-gradient(rgba(255,255,255,0.65) 1.5px, transparent 3px),
+        radial-gradient(rgba(255,255,255,0.35) 1px, transparent 2.5px),
+        radial-gradient(circle at 82% 14%, rgba(251, 191, 36, 0.16), transparent 45%),
+        radial-gradient(circle at 18% 85%, rgba(14, 165, 233, 0.22), transparent 55%);
+      background-size: 220px 220px, 140px 140px, 100% 100%, 100% 100%;
+      background-position: 0 0, 50px 70px, center, center;
     }
 
     /* Animaciones suaves */
@@ -179,7 +179,7 @@
   </section>
 
   <!-- SECCIÓN 2: REIKI + RULETA INTERACTIVA DE CHAKRAS -->
-  <section id="reiki" class="relative pt-24 pb-12 bg-[#EFECE6] overflow-hidden border-t border-stone-200">
+  <section id="reiki" class="relative py-24 bg-[#EFECE6] overflow-hidden border-t border-stone-200">
     <!-- Hojas botánicas decorativas -->
     <svg class="absolute top-0 left-0 w-64 h-64 text-sage/20 pointer-events-none" viewBox="0 0 200 200" fill="currentColor">
       <path d="M10,10 C60,10 110,50 120,110 C60,100 20,60 10,10 Z"/>
@@ -303,15 +303,15 @@
 
       </div>
     </div>
-
-    <!-- DEGRADADO DE TRANSICIÓN SUAVE (CREPÚSCULO -> NOCHE ESTRELLADA) -->
-    <div class="h-44 sm:h-56 w-full mt-16 bg-gradient-to-b from-[#EFECE6] via-[#2B4251] to-[#071624] pointer-events-none"></div>
   </section>
 
-  <!-- SECCIÓN 3: CONSTELACIÓN FAMILIAR (Inmersión nocturna con Sol, Luna, Árbol, Meditación, Chakras y Mar) -->
-  <section id="constelaciones" class="relative pt-8 pb-0 starry-cosmos text-white overflow-hidden">
+  <!-- SECCIÓN 3: CONSTELACIÓN FAMILIAR (Desvanecido superior continuo + Cosmos + Mar) -->
+  <section id="constelaciones" class="relative pt-0 pb-0 starry-cosmos text-white overflow-hidden">
     
-    <div class="max-w-6xl mx-auto px-6 relative z-10">
+    <!-- DEGRADADO DESVANECIDO SUPERIOR (De #EFECE6 a transparente sobre el cielo nocturno) -->
+    <div class="w-full h-36 sm:h-48 bg-gradient-to-b from-[#EFECE6] via-[#EFECE6]/45 to-transparent pointer-events-none"></div>
+
+    <div class="max-w-6xl mx-auto px-6 relative z-10 pt-2">
       <!-- Encabezado con Luna Llena (Izquierda) y Sol Radiante (Derecha) -->
       <div class="flex justify-between items-center mb-10">
         <!-- Luna llena -->
@@ -451,15 +451,12 @@
 
     <!-- MAR DE FONDO EN CAPAS (Transición acuática suave de regreso a la luz) -->
     <div class="relative w-full h-36 sm:h-48 mt-14 overflow-hidden">
-      <!-- Ola profunda trasera -->
       <svg class="absolute bottom-0 w-[115%] -left-[7%] h-36 sm:h-48 text-sky-900/70 animate-wave-slow" viewBox="0 0 1440 160" preserveAspectRatio="none" fill="currentColor">
         <path d="M0,45 C320,130 520,-10 820,65 C1100,135 1280,20 1440,55 L1440,160 L0,160 Z"/>
       </svg>
-      <!-- Ola turquesa intermedia -->
       <svg class="absolute bottom-0 w-[115%] -left-[7%] h-28 sm:h-36 text-teal-700/60 animate-wave-fast" viewBox="0 0 1440 160" preserveAspectRatio="none" fill="currentColor">
         <path d="M0,75 C280,10 580,140 900,65 C1160,10 1320,90 1440,70 L1440,160 L0,160 Z"/>
       </svg>
-      <!-- Ola de espuma color arena que conecta con el footer -->
       <svg class="relative w-full h-20 sm:h-28 text-sand mt-16 block" viewBox="0 0 1440 100" preserveAspectRatio="none" fill="currentColor">
         <path d="M0,45 C360,105 540,-5 780,50 C1020,105 1240,15 1440,55 L1440,100 L0,100 Z"/>
       </svg>
@@ -514,7 +511,6 @@
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
-          // Modo Noche Estrellada
           navbar.classList.remove('bg-sand/85', 'text-stone-800', 'border-stone-200/70');
           navbar.classList.add('bg-[#071624]/90', 'text-amber-50', 'border-white/10');
           navBrandTitle.classList.replace('text-stone-800', 'text-amber-100');
@@ -523,7 +519,6 @@
           navCta.classList.replace('bg-sage', 'bg-amber-500');
           navCta.classList.replace('text-white', 'text-slate-950');
         } else {
-          // Modo Día / Arena
           navbar.classList.add('bg-sand/85', 'text-stone-800', 'border-stone-200/70');
           navbar.classList.remove('bg-[#071624]/90', 'text-amber-50', 'border-white/10');
           navBrandTitle.classList.replace('text-amber-100', 'text-stone-800');
@@ -607,11 +602,10 @@
 
     let currentRotation = 0;
 
-    // Construir los 7 botones alrededor de la ruleta
     chakras.forEach((chakra, index) => {
       const angle = (index * (360 / chakras.length)) - 90;
       const rad = (angle * Math.PI) / 180;
-      const radius = 104; // distancia desde el centro
+      const radius = 104;
       const x = Math.cos(rad) * radius;
       const y = Math.sin(rad) * radius;
 
@@ -630,16 +624,13 @@
 
     function selectChakra(index) {
       const chakra = chakras[index];
-      // Rotar el anillo suavemente
       currentRotation += 102;
       wheel.style.transform = `rotate(${currentRotation}deg)`;
 
-      // Mantener los textos de los botones derechos mientras gira el anillo
       Array.from(wheel.children).forEach(child => {
         child.style.transform = `rotate(${-currentRotation}deg)`;
       });
 
-      // Actualizar tarjeta e iluminación central
       centerAura.style.backgroundColor = chakra.aura;
       chakraDot.style.backgroundColor = chakra.color;
       chakraName.textContent = chakra.name;
@@ -649,7 +640,7 @@
 
     spinBtn.addEventListener('click', () => {
       const randomIndex = Math.floor(Math.random() * chakras.length);
-      currentRotation += 360; // vuelta completa extra al presionar girar
+      currentRotation += 360;
       selectChakra(randomIndex);
     });
   </script>
