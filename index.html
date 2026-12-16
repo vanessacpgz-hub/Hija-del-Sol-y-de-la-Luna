@@ -112,41 +112,96 @@
     </div>
   </header>
 
-  <!-- SECCIÓN 1: QUIÉN SOY (Hola, soy Diana) -->
-  <section id="quien-soy" class="relative pt-28 pb-20 md:pt-36 md:pb-28 overflow-hidden">
-    <div class="absolute -top-16 -left-16 w-72 h-72 rounded-full bg-amber-300/20 blur-3xl pointer-events-none"></div>
-    <div class="absolute bottom-0 right-0 w-96 h-96 rounded-full bg-sky-300/20 blur-3xl pointer-events-none"></div>
+  <!-- SECCIÓN 1: QUIÉN SOY (Con atmósfera de Sol artístico y Agua cristalina) -->
+  <section id="quien-soy" class="relative pt-28 pb-24 md:pt-36 md:pb-32 overflow-hidden bg-gradient-to-br from-[#FDF8EE] via-[#F4F8FA] to-[#E3F2F8]">
+
+    <!-- Resplandor solar cálido (arriba izquierda) y reflejo de agua (abajo derecha) -->
+    <div class="absolute -top-20 -left-20 w-96 h-96 rounded-full bg-amber-300/25 blur-3xl pointer-events-none"></div>
+    <div class="absolute top-1/3 right-0 w-[30rem] h-[30rem] rounded-full bg-sky-300/25 blur-3xl pointer-events-none"></div>
+
+    <!-- Ondas de agua acuarela sutiles en el fondo -->
+    <div class="absolute inset-x-0 bottom-0 h-44 sm:h-56 pointer-events-none overflow-hidden">
+      <svg class="absolute bottom-0 w-[115%] -left-[7%] h-40 sm:h-52 text-sky-400/15 animate-wave-slow" viewBox="0 0 1440 160" preserveAspectRatio="none" fill="currentColor">
+        <path d="M0,45 C320,125 540,-10 840,65 C1120,135 1290,20 1440,55 L1440,160 L0,160 Z"/>
+      </svg>
+      <svg class="absolute bottom-0 w-[115%] -left-[7%] h-32 sm:h-40 text-cyan-500/15 animate-wave-fast" viewBox="0 0 1440 160" preserveAspectRatio="none" fill="currentColor">
+        <path d="M0,75 C290,10 590,135 910,60 C1170,5 1330,85 1440,65 L1440,160 L0,160 Z"/>
+      </svg>
+      <svg class="absolute bottom-0 w-full h-16 sm:h-24 text-[#EFECE6]" viewBox="0 0 1440 100" preserveAspectRatio="none" fill="currentColor">
+        <path d="M0,50 C360,105 560,0 820,55 C1080,105 1260,15 1440,50 L1440,100 L0,100 Z"/>
+      </svg>
+    </div>
 
     <div class="max-w-6xl mx-auto px-6 relative z-10">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-        
-        <!-- Foto de Diana con Solecito flotante -->
-        <div class="lg:col-span-5 relative flex justify-center">
-          <div class="relative w-full max-w-sm">
-            <!-- Sol decorativo detrás de la foto -->
-            <svg class="w-28 h-28 text-amber-400/70 absolute -top-8 -left-8 animate-float" viewBox="0 0 100 100" fill="currentColor">
-              <circle cx="50" cy="50" r="24"/>
-              <g stroke="currentColor" stroke-width="3" stroke-linecap="round">
-                <line x1="50" y1="6" x2="50" y2="18"/><line x1="50" y1="82" x2="50" y2="94"/>
-                <line x1="6" y1="50" x2="18" y2="50"/><line x1="82" y1="50" x2="94" y2="50"/>
-                <line x1="19" y1="19" x2="27" y2="27"/><line x1="73" y1="73" x2="81" y2="81"/>
-                <line x1="81" y1="19" x2="73" y2="27"/><line x1="27" y1="73" x2="19" y2="81"/>
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <!-- Foto de Diana con Sol Artístico de Rayos Ondulados -->
+        <div class="md:col-span-5 relative flex justify-center min-w-0">
+          <div class="relative w-full max-w-xs sm:max-w-sm">
+            <svg class="w-32 h-32 sm:w-36 sm:h-36 absolute -top-11 -left-11 sm:-top-12 sm:-left-12 z-10 pointer-events-none drop-shadow-[0_6px_18px_rgba(245,158,11,0.35)]" viewBox="0 0 200 200" fill="none">
+              <defs>
+                <radialGradient id="heroSunCore" cx="40%" cy="40%" r="60%">
+                  <stop offset="0%" stop-color="#FEF08A"/>
+                  <stop offset="55%" stop-color="#FBBF24"/>
+                  <stop offset="100%" stop-color="#D97706"/>
+                </radialGradient>
+                <linearGradient id="heroSunRay" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#FDE047"/>
+                  <stop offset="100%" stop-color="#EA580C"/>
+                </linearGradient>
+              </defs>
+
+              <circle cx="100" cy="100" r="68" fill="#FDE047" opacity="0.22"/>
+
+              <g class="animate-sun-rays">
+                <path d="M100 10 C104 28, 94 36, 100 48 C106 36, 96 28, 100 10 Z" fill="url(#heroSunRay)"/>
+                <path d="M100 190 C104 172, 94 164, 100 152 C106 164, 96 172, 100 190 Z" fill="url(#heroSunRay)"/>
+                <path d="M10 100 C28 104, 36 94, 48 100 C36 106, 28 96, 10 100 Z" fill="url(#heroSunRay)"/>
+                <path d="M190 100 C172 104, 164 94, 152 100 C164 106, 172 96, 190 100 Z" fill="url(#heroSunRay)"/>
+                <path d="M36 36 C51 46, 52 57, 63 63 C57 52, 46 51, 36 36 Z" fill="url(#heroSunRay)"/>
+                <path d="M164 164 C149 154, 148 143, 137 137 C143 148, 154 149, 164 164 Z" fill="url(#heroSunRay)"/>
+                <path d="M164 36 C154 51, 143 52, 137 63 C148 57, 149 46, 164 36 Z" fill="url(#heroSunRay)"/>
+                <path d="M36 164 C46 149, 57 148, 63 137 C52 143, 51 154, 36 164 Z" fill="url(#heroSunRay)"/>
+
+                <g stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round" opacity="0.85">
+                  <line x1="68" y1="22" x2="75" y2="42"/>
+                  <line x1="132" y1="22" x2="125" y2="42"/>
+                  <line x1="178" y1="68" x2="158" y2="75"/>
+                  <line x1="178" y1="132" x2="158" y2="125"/>
+                  <line x1="132" y1="178" x2="125" y2="158"/>
+                  <line x1="68" y1="178" x2="75" y2="158"/>
+                  <line x1="22" y1="132" x2="42" y2="125"/>
+                  <line x1="22" y1="68" x2="42" y2="75"/>
+                </g>
               </g>
+
+              <circle cx="100" cy="100" r="38" fill="url(#heroSunCore)"/>
+              <circle cx="100" cy="100" r="31" stroke="#FEF9C3" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.7"/>
             </svg>
 
-          <!-- Foto Principal de Diana -->
-            <div class="rounded-[2rem] overflow-hidden shadow-xl border-4 border-white aspect-[4/5] bg-stone-200">
-              <img 
-                src="diana.jpg" 
-                alt="Diana - Terapeuta Holística" 
-                class="w-full h-full object-cover object-center" 
+            <div class="rounded-[2rem] overflow-hidden shadow-xl border-4 border-white/95 aspect-[4/5] bg-stone-200 relative z-0">
+              <img
+                src="diana.jpg"
+                alt="Diana - Terapeuta Holística"
+                class="w-full h-full object-cover object-top"
               />
             </div>
+
+            <svg class="w-24 h-12 text-sky-500/75 absolute -bottom-4 -right-4 z-10 pointer-events-none" viewBox="0 0 120 60" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+              <path d="M10 25 C28 12, 46 38, 65 25 C84 12, 98 32, 112 22"/>
+              <path d="M22 40 C38 28, 54 50, 72 38 C88 28, 98 44, 108 38" stroke="#38BDF8" stroke-width="2.5"/>
+            </svg>
           </div>
         </div>
 
         <!-- Texto de Presentación -->
-        <div class="lg:col-span-7 space-y-6">
+        <div class="md:col-span-7 space-y-6 min-w-0">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/80 backdrop-blur-sm border border-sky-200/70 text-xs font-semibold tracking-widest uppercase text-sky-900 shadow-xs">
+            <span>☀ Energía Solar</span>
+            <span class="text-amber-500">•</span>
+            <span>Fluidez del Agua 🌊</span>
+          </div>
+
           <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-semibold text-stone-900 leading-tight">
             ¡Hola, soy <span class="text-amber-700 italic font-serif font-normal">Diana</span>!
           </h1>
@@ -161,14 +216,14 @@
 
           <!-- Credenciales destacadas -->
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-            <div class="p-4 rounded-2xl bg-white/70 border border-stone-200/80 flex items-start gap-3">
+            <div class="p-4 rounded-2xl bg-white/80 backdrop-blur-xs border border-amber-200/60 flex items-start gap-3 shadow-xs">
               <span class="text-2xl">✨</span>
               <div>
                 <h3 class="font-semibold text-stone-800 text-sm">Máster Reiki</h3>
                 <p class="text-xs text-stone-500 mt-0.5">Federación Americana de Maestros Reiki</p>
               </div>
             </div>
-            <div class="p-4 rounded-2xl bg-white/70 border border-stone-200/80 flex items-start gap-3">
+            <div class="p-4 rounded-2xl bg-white/80 backdrop-blur-xs border border-sky-200/60 flex items-start gap-3 shadow-xs">
               <span class="text-2xl">🌿</span>
               <div>
                 <h3 class="font-semibold text-stone-800 text-sm">Coach Transformacional</h3>
