@@ -84,11 +84,10 @@
 </head>
 <body class="bg-sand text-stone-800 font-sans antialiased selection:bg-clay/40">
 
-  <!-- NAVEGACIÓN CAMALEÓNICA (Cambia a modo oscuro al entrar al cosmos) -->
+  <!-- NAVEGACIÓN CAMALEÓNICA -->
   <header id="main-navbar" class="fixed top-0 w-full z-50 bg-sand/85 text-stone-800 backdrop-blur-md border-b border-stone-200/70 transition-all duration-700">
     <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
       <a href="#quien-soy" class="flex items-center gap-2.5 group">
-        <!-- Ícono Sol y Agua -->
         <svg class="w-8 h-8 text-amber-500 transition-transform duration-500 group-hover:rotate-45" viewBox="0 0 64 64" fill="none">
           <circle cx="32" cy="28" r="11" fill="#EAB308" fill-opacity="0.85"/>
           <path d="M32 8V13M32 43V48M12 28H17M47 28H52M18 14L21.5 17.5M42.5 38.5L46 42M46 14L42.5 17.5M21.5 38.5L18 42" stroke="#D97706" stroke-width="2.5" stroke-linecap="round"/>
@@ -112,10 +111,9 @@
     </div>
   </header>
 
-  <!-- SECCIÓN 1: QUIÉN SOY (Con atmósfera de Sol artístico y Agua cristalina) -->
+  <!-- SECCIÓN 1: QUIÉN SOY (Atmósfera de Sol artístico y Agua cristalina) -->
   <section id="quien-soy" class="relative pt-28 pb-24 md:pt-36 md:pb-32 overflow-hidden bg-gradient-to-br from-[#FDF8EE] via-[#F4F8FA] to-[#E3F2F8]">
-
-    <!-- Resplandor solar cálido (arriba izquierda) y reflejo de agua (abajo derecha) -->
+    
     <div class="absolute -top-20 -left-20 w-96 h-96 rounded-full bg-amber-300/25 blur-3xl pointer-events-none"></div>
     <div class="absolute top-1/3 right-0 w-[30rem] h-[30rem] rounded-full bg-sky-300/25 blur-3xl pointer-events-none"></div>
 
@@ -134,10 +132,11 @@
 
     <div class="max-w-6xl mx-auto px-6 relative z-10">
       <div class="grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-12 items-center">
-
-        <!-- Foto de Diana con Sol Artístico de Rayos Ondulados -->
+        
+        <!-- Foto de Diana con Sol Artístico -->
         <div class="md:col-span-5 relative flex justify-center min-w-0">
           <div class="relative w-full max-w-xs sm:max-w-sm">
+            
             <svg class="w-32 h-32 sm:w-36 sm:h-36 absolute -top-11 -left-11 sm:-top-12 sm:-left-12 z-10 pointer-events-none drop-shadow-[0_6px_18px_rgba(245,158,11,0.35)]" viewBox="0 0 200 200" fill="none">
               <defs>
                 <radialGradient id="heroSunCore" cx="40%" cy="40%" r="60%">
@@ -180,10 +179,10 @@
             </svg>
 
             <div class="rounded-[2rem] overflow-hidden shadow-xl border-4 border-white/95 aspect-[4/5] bg-stone-200 relative z-0">
-              <img
-                src="diana.jpg"
-                alt="Diana - Terapeuta Holística"
-                class="w-full h-full object-cover object-top"
+              <img 
+                src="diana.jpg" 
+                alt="Diana - Terapeuta Holística" 
+                class="w-full h-full object-cover object-top" 
               />
             </div>
 
@@ -196,6 +195,12 @@
 
         <!-- Texto de Presentación -->
         <div class="md:col-span-7 space-y-6 min-w-0">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/80 backdrop-blur-sm border border-sky-200/70 text-xs font-semibold tracking-widest uppercase text-sky-900 shadow-xs">
+            <span>☀ Energía Solar</span>
+            <span class="text-amber-500">•</span>
+            <span>Fluidez del Agua 🌊</span>
+          </div>
+
           <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-semibold text-stone-900 leading-tight">
             ¡Hola, soy <span class="text-amber-700 italic font-serif font-normal">Diana</span>!
           </h1>
@@ -208,17 +213,16 @@
             Actualmente soy <strong>Máster Reiki</strong> certificada por la <em>Federación Americana de Maestros Reiki</em> y estoy certificada como <strong>Coach Transformacional de Vida</strong> para poder acompañarte con amor y respeto en tus procesos personales a través de una constelación familiar o una armonización energética.
           </p>
 
-          <!-- Credenciales destacadas -->
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
             <div class="p-4 rounded-2xl bg-white/80 backdrop-blur-xs border border-amber-200/60 flex items-start gap-3 shadow-xs">
-            
+              <span class="text-2xl">✨</span>
               <div>
                 <h3 class="font-semibold text-stone-800 text-sm">Máster Reiki</h3>
                 <p class="text-xs text-stone-500 mt-0.5">Federación Americana de Maestros Reiki</p>
               </div>
             </div>
             <div class="p-4 rounded-2xl bg-white/80 backdrop-blur-xs border border-sky-200/60 flex items-start gap-3 shadow-xs">
-          
+              <span class="text-2xl">🌿</span>
               <div>
                 <h3 class="font-semibold text-stone-800 text-sm">Coach Transformacional</h3>
                 <p class="text-xs text-stone-500 mt-0.5">Acompañamiento en Constelaciones y Oráculo</p>
@@ -231,9 +235,8 @@
     </div>
   </section>
 
-  <!-- SECCIÓN 2: REIKI + RULETA INTERACTIVA DE CHAKRAS -->
+  <!-- SECCIÓN 2: REIKI + RULETA DE CHAKRAS + APARTADO DE CUARZOS -->
   <section id="reiki" class="relative py-24 bg-[#EFECE6] overflow-hidden border-t border-stone-200">
-    <!-- Hojas botánicas decorativas -->
     <svg class="absolute top-0 left-0 w-64 h-64 text-sage/20 pointer-events-none" viewBox="0 0 200 200" fill="currentColor">
       <path d="M10,10 C60,10 110,50 120,110 C60,100 20,60 10,10 Z"/>
       <path d="M30,90 C70,80 110,100 130,140 C80,140 45,120 30,90 Z"/>
@@ -242,29 +245,19 @@
     <div class="max-w-6xl mx-auto px-6 relative z-10">
       
       <!-- Encabezado con Letras Doradas y Banner "Vuelve a tu centro" -->
-      <div class="max-w-6xl mx-auto mb-16 grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_28rem] gap-8 items-center">
-        <div class="text-center">
-          <span class="uppercase tracking-[0.25em] text-xs font-semibold text-sage block mb-2">Armonizaciones Energéticas</span>
-          <h2 class="font-display text-5xl sm:text-6xl font-bold gold-foil-text tracking-wide mb-4">
-            REIKI
-          </h2>
-          <div class="inline-block px-6 py-2 bg-clay/35 rounded-lg border border-clay/60">
-            <p class="font-display text-lg sm:text-xl tracking-widest text-stone-800 uppercase">
-              Vuelve a tu centro
-            </p>
-          </div>
-          <p class="mt-4 text-stone-600 font-serif text-xl italic">
-            "Recupera tu equilibrio, claridad mental y bienestar integral"
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="uppercase tracking-[0.25em] text-xs font-semibold text-sage block mb-2">Armonizaciones Energéticas</span>
+        <h2 class="font-display text-5xl sm:text-6xl font-bold gold-foil-text tracking-wide mb-4">
+          REIKI
+        </h2>
+        <div class="inline-block px-6 py-2 bg-clay/35 rounded-lg border border-clay/60">
+          <p class="font-display text-lg sm:text-xl tracking-widest text-stone-800 uppercase">
+            Vuelve a tu centro
           </p>
         </div>
-
-        <div class="h-64 rounded-3xl overflow-hidden shadow-xl border-4 border-white bg-stone-200">
-          <img
-            src="meditacion.jpg"
-            alt="Persona meditando al amanecer"
-            class="w-full h-full object-cover object-center"
-          />
-        </div>
+        <p class="mt-4 text-stone-600 font-serif text-xl italic">
+          "Recupera tu equilibrio, claridad mental y bienestar integral"
+        </p>
       </div>
 
       <!-- Grid Principal de Reiki -->
@@ -292,7 +285,7 @@
           <!-- Beneficios -->
           <div class="bg-white/90 p-7 rounded-3xl shadow-sm border border-stone-200/80">
             <h4 class="font-display text-lg font-bold text-stone-800 mb-4 flex items-center gap-2">
-              <span class="text-sage"></span> Beneficios de tu sesión
+              <span class="text-sage">🌿</span> Beneficios de tu sesión
             </h4>
             <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-stone-700 text-sm">
               <li class="flex items-center gap-2.5">
@@ -325,17 +318,10 @@
           <h3 class="font-display text-2xl font-bold text-stone-800 mt-1 mb-2">Ruleta de los 7 Chakras</h3>
           <p class="text-xs text-stone-500 mb-6">Haz clic en un color o gira la ruleta para descubrir qué energía necesitas armonizar hoy</p>
 
-          <!-- Contenedor de la Ruleta Giratoria -->
           <div class="relative w-64 h-64 sm:w-72 sm:h-72 flex items-center justify-center my-2">
-            <!-- Anillo exterior punteado -->
             <div class="absolute inset-3 rounded-full border border-dashed border-stone-300"></div>
+            <div id="chakra-wheel" class="absolute inset-0 transition-transform duration-1000 ease-out"></div>
 
-            <!-- Disco giratorio con los 7 Chakras -->
-            <div id="chakra-wheel" class="absolute inset-0 transition-transform duration-1000 ease-out">
-              <!-- Los 7 nodos se posicionan alrededor del círculo vía JS -->
-            </div>
-
-            <!-- Centro fijo: Silueta de meditación que cambia de aura según el chakra elegido -->
             <div id="chakra-center-aura" class="w-28 h-28 rounded-full bg-red-500/15 flex flex-col items-center justify-center transition-colors duration-500 border border-stone-200/60 shadow-inner z-10">
               <svg class="w-14 h-14 text-stone-700" viewBox="0 0 100 100" fill="currentColor">
                 <circle cx="50" cy="26" r="10"/>
@@ -344,12 +330,10 @@
             </div>
           </div>
 
-          <!-- Botón para girar aleatoriamente -->
           <button id="spin-chakra-btn" type="button" class="mt-4 px-5 py-2 rounded-full bg-sand hover:bg-clay/40 border border-clay text-stone-800 text-xs font-semibold tracking-wider uppercase transition flex items-center gap-2 shadow-sm">
-            <span>Girar Ruleta Energética</span>
+            <span>✨ Girar Ruleta Energética</span>
           </button>
 
-          <!-- Tarjeta de información del Chakra activo -->
           <div id="chakra-info-card" class="mt-6 w-full p-5 rounded-2xl bg-[#F7F3EB] border border-stone-200/80 text-left transition-all duration-300">
             <div class="flex items-center justify-between mb-1.5">
               <div class="flex items-center gap-2.5">
@@ -365,19 +349,68 @@
         </div>
 
       </div>
+
+      <!-- NUEVO APARTADO DENTRO DE REIKI: USO DE CUARZOS -->
+      <div class="mt-10 bg-white/95 backdrop-blur-sm p-8 sm:p-10 rounded-3xl shadow-sm border border-clay/60">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-stone-200/80">
+          <div>
+            <span class="text-xs uppercase tracking-[0.22em] text-amber-800 font-semibold">Cristaloterapia en Sesión</span>
+            <h3 class="font-display text-2xl sm:text-3xl font-bold text-stone-900 mt-1">
+              El Poder de los Cuarzos en tu Reiki
+            </h3>
+          </div>
+          <p class="text-sm text-stone-600 max-w-md leading-relaxed">
+            En tus sesiones integro <strong>cuarzos naturales</strong> colocados estratégicamente sobre los centros energéticos para amplificar la armonización, absorber cargas densas y sellar tu calma.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-6">
+          <div class="p-4 rounded-2xl bg-[#FDF4F6] border border-rose-200/70">
+            <div class="flex items-center gap-2.5 mb-2">
+              <span class="w-3.5 h-3.5 rounded-full bg-rose-300 border border-rose-400"></span>
+              <h4 class="font-semibold text-stone-800 text-sm">Cuarzo Rosa</h4>
+            </div>
+            <p class="text-xs text-stone-600 leading-relaxed">Suaviza tensiones emocionales, abre el corazón y promueve la ternura y el amor propio.</p>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-[#F6F2FC] border border-purple-200/70">
+            <div class="flex items-center gap-2.5 mb-2">
+              <span class="w-3.5 h-3.5 rounded-full bg-purple-500"></span>
+              <h4 class="font-semibold text-stone-800 text-sm">Amatista</h4>
+            </div>
+            <p class="text-xs text-stone-600 leading-relaxed">Calma la mente acelerada, ayuda a liberar el estrés y favorece un descanso profundo.</p>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-[#FEF9EC] border border-amber-200/70">
+            <div class="flex items-center gap-2.5 mb-2">
+              <span class="w-3.5 h-3.5 rounded-full bg-amber-300 border border-amber-400"></span>
+              <h4 class="font-semibold text-stone-800 text-sm">Citrino y Cuarzo Cristal</h4>
+            </div>
+            <p class="text-xs text-stone-600 leading-relaxed">Aportan claridad, vitalidad solar y amplifican la energía vital durante la armonización.</p>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-[#F1F5F9] border border-slate-300/70">
+            <div class="flex items-center gap-2.5 mb-2">
+              <span class="w-3.5 h-3.5 rounded-full bg-slate-800"></span>
+              <h4 class="font-semibold text-stone-800 text-sm">Obsidiana / Turmalina</h4>
+            </div>
+            <p class="text-xs text-stone-600 leading-relaxed">Ayudan a enraizar, descargar energías pesadas y brindarte protección y contención.</p>
+          </div>
+        </div>
+      </div>
+
     </div>
   </section>
 
-  <!-- SECCIÓN 3: CONSTELACIÓN FAMILIAR (Desvanecido superior continuo + Cosmos + Mar) -->
+  <!-- SECCIÓN 3: CONSTELACIÓN FAMILIAR (Enfocada en raíces, árbol y sistema familiar) -->
   <section id="constelaciones" class="relative pt-0 pb-0 starry-cosmos text-white overflow-hidden">
     
-    <!-- DEGRADADO DESVANECIDO SUPERIOR (De #EFECE6 a transparente sobre el cielo nocturno) -->
+    <!-- DEGRADADO DESVANECIDO SUPERIOR -->
     <div class="w-full h-36 sm:h-48 bg-gradient-to-b from-[#EFECE6] via-[#EFECE6]/45 to-transparent pointer-events-none"></div>
 
     <div class="max-w-6xl mx-auto px-6 relative z-10 pt-2">
       <!-- Encabezado con Luna Llena (Izquierda) y Sol Radiante (Derecha) -->
       <div class="flex justify-between items-center mb-10">
-        <!-- Luna llena -->
         <div class="flex items-center">
           <svg class="w-16 h-16 sm:w-24 sm:h-24 drop-shadow-[0_0_20px_rgba(255,255,255,0.45)] animate-float" viewBox="0 0 100 100">
             <defs>
@@ -394,7 +427,6 @@
           </svg>
         </div>
 
-        <!-- Título Central -->
         <div class="text-center px-2">
           <p class="text-amber-300/90 text-xs sm:text-sm tracking-[0.3em] uppercase mb-2">Hija del Sol y del Agua</p>
           <h2 class="font-display text-3xl sm:text-5xl font-bold text-amber-50 tracking-wide">
@@ -402,7 +434,6 @@
           </h2>
         </div>
 
-        <!-- Sol Dorado con rayos giratorios -->
         <div class="flex items-center">
           <svg class="w-16 h-16 sm:w-24 sm:h-24 text-amber-400 drop-shadow-[0_0_25px_rgba(251,191,36,0.65)]" viewBox="0 0 100 100" fill="currentColor">
             <circle cx="50" cy="50" r="21" fill="#FBBF24"/>
@@ -413,116 +444,71 @@
         </div>
       </div>
 
-      <!-- CONTENIDO CENTRAL: MEDITACIÓN + TEXTO + ÁRBOL GENEALÓGICO + MANOS CON CHAKRAS -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center my-12">
+      <!-- BLOQUE PRINCIPAL DE CONSTELACIONES: ILUSTRACIÓN DE RAÍCES + TEXTO + FOTO DE CONSTELACIÓN -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center my-10">
         
-        <!-- Izquierda: Mujer en Meditación rodeada de Chakras -->
-        <div class="lg:col-span-3 flex flex-col items-center justify-center">
-          <svg class="w-52 h-52 animate-float" viewBox="0 0 220 220" fill="none">
-            <circle cx="110" cy="28" r="9" fill="#A855F7"/>
-            <circle cx="52" cy="58" r="9" fill="#EC4899"/>
-            <circle cx="168" cy="58" r="9" fill="#F97316"/>
-            <circle cx="38" cy="115" r="9" fill="#6366F1"/>
-            <circle cx="182" cy="115" r="9" fill="#EAB308"/>
-            <circle cx="58" cy="172" r="9" fill="#06B6D4"/>
-            <circle cx="162" cy="172" r="9" fill="#22C55E"/>
-            <circle cx="110" cy="72" r="16" fill="#F8FAFC"/>
-            <path d="M82 145 C82 110, 94 94, 110 94 C126 94, 138 110, 138 145 L165 168 C170 173, 165 180, 155 180 L65 180 C55 180, 50 173, 55 168 Z" fill="#F8FAFC"/>
-            <path d="M92 122 L72 150 L95 155 M128 122 L148 150 L125 155" stroke="#081826" stroke-width="3" stroke-linecap="round"/>
+        <!-- Izquierda: Ilustración de Árbol y Raíces integrada al estilo de la página -->
+        <div class="lg:col-span-4 bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-6 text-center shadow-xl">
+          <p class="font-serif italic text-amber-200 text-lg leading-snug mb-4">
+            "Cuando miramos nuestras raíces es más fácil comprender nuestro camino"
+          </p>
+          <svg class="w-full h-56 mx-auto" viewBox="0 0 260 220" fill="none">
+            <!-- Copa frondosa en tonos salvia y esmeralda suave -->
+            <circle cx="130" cy="62" r="38" fill="#6E8B74" opacity="0.9"/>
+            <circle cx="96" cy="72" r="28" fill="#5F7464" opacity="0.9"/>
+            <circle cx="164" cy="72" r="28" fill="#5F7464" opacity="0.9"/>
+            <circle cx="115" cy="45" r="26" fill="#84A38A" opacity="0.85"/>
+            <circle cx="148" cy="48" r="24" fill="#84A38A" opacity="0.85"/>
+
+            <!-- Tronco -->
+            <path d="M122 125 C124 102, 126 85, 125 68 L135 68 C134 85, 136 102, 138 125 Z" fill="#A68263"/>
+
+            <!-- Raíces profundas ramificadas -->
+            <path d="M125 125 C105 140, 82 152, 52 162 M130 125 C124 148, 118 170, 108 195 M130 125 C136 148, 144 170, 154 195 M135 125 C155 140, 178 152, 208 162 M128 138 C100 155, 78 175, 62 192 M132 138 C160 155, 182 175, 198 192" stroke="#D6BCA0" stroke-width="2.5" stroke-linecap="round" opacity="0.9"/>
           </svg>
-          <span class="text-xs tracking-widest uppercase text-sky-200/80 mt-2">Conexión Interior</span>
+          <span class="text-xs tracking-widest uppercase text-sky-200/80 block mt-2">Raíces & Linaje</span>
         </div>
 
         <!-- Centro: Texto explicativo de Constelaciones Familiares -->
-        <div class="lg:col-span-6 bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-8 sm:p-10 shadow-2xl space-y-5">
-          <p class="font-serif text-xl sm:text-2xl text-amber-100 leading-relaxed">
+        <div class="lg:col-span-4 bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-7 sm:p-8 shadow-2xl space-y-4">
+          <p class="font-serif text-xl text-amber-100 leading-relaxed">
             Es una práctica terapéutica que nos permite <strong>mirar nuestra realidad desde una perspectiva en 3ª persona</strong>, con la finalidad de encontrar la solución a un problema y comprender desde dónde nos estamos relacionando con los demás a nuestro alrededor.
           </p>
-          <p class="text-sky-100/90 leading-relaxed text-sm sm:text-base">
+          <p class="text-sky-100/90 leading-relaxed text-sm">
             A través de este acompañamiento podrás <strong>identificar si existen problemas o lealtades inconscientes</strong> en tu sistema familiar y elegir conscientemente si te encaminas a resolverlos o reconocer si existe alguna resistencia.
           </p>
-          <div class="pt-3 flex flex-wrap gap-3">
-            <span class="px-3.5 py-1.5 rounded-full bg-teal-900/80 border border-teal-400/30 text-xs text-teal-200">Perspectiva Sistémica</span>
-            <span class="px-3.5 py-1.5 rounded-full bg-sky-900/80 border border-sky-400/30 text-xs text-sky-200">Sanación de Raíz</span>
-            <span class="px-3.5 py-1.5 rounded-full bg-amber-900/60 border border-amber-400/30 text-xs text-amber-200">Claridad Emocional</span>
+          <div class="pt-2 flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-full bg-teal-900/80 border border-teal-400/30 text-xs text-teal-200">Perspectiva Sistémica</span>
+            <span class="px-3 py-1 rounded-full bg-amber-900/60 border border-amber-400/30 text-xs text-amber-200">Sistema Familiar</span>
           </div>
         </div>
 
-        <!-- Derecha: Árbol Familiar + Manos sosteniendo los 7 Chakras -->
-        <div class="lg:col-span-3 flex flex-col items-center gap-8">
-          <div class="text-center">
-            <svg class="w-44 h-36 mx-auto" viewBox="0 0 200 160" fill="none">
-              <path d="M92 150 L95 100 L65 70 M108 150 L105 100 L135 70 M100 105 L100 55 M85 85 L50 85 M115 85 L150 85" stroke="#CBD5E1" stroke-width="5" stroke-linecap="round"/>
-              <circle cx="55" cy="48" r="6" fill="#F8FAFC"/><path d="M47 68 C47 58, 63 58, 63 68" fill="#F8FAFC"/>
-              <circle cx="100" cy="35" r="6" fill="#F8FAFC"/><path d="M92 55 C92 45, 108 45, 108 55" fill="#F8FAFC"/>
-              <circle cx="145" cy="48" r="6" fill="#F8FAFC"/><path d="M137 68 C137 58, 153 58, 153 68" fill="#F8FAFC"/>
-              <circle cx="40" cy="105" r="5" fill="#94A3B8"/><path d="M33 122 C33 113, 47 113, 47 122" fill="#94A3B8"/>
-              <circle cx="160" cy="105" r="5" fill="#94A3B8"/><path d="M153 122 C153 113, 167 113, 167 122" fill="#94A3B8"/>
-            </svg>
-            <span class="text-xs tracking-widest uppercase text-sky-200/80">Sistema Familiar</span>
+        <!-- Derecha: Foto real de Constelaciones con Árbol de Cuarzos y Figuras -->
+        <div class="lg:col-span-4 bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-4 shadow-2xl">
+          <div class="rounded-2xl overflow-hidden aspect-[4/5] bg-stone-900/60">
+            <img 
+              src="constelacion-cuarzos.jpg" 
+              alt="Árbol de cuarzos y figuras para constelación familiar" 
+              class="w-full h-full object-cover"
+            />
           </div>
-
-          <!-- Manos sosteniendo la columna de 7 Chakras -->
-          <div class="flex flex-col items-center">
-            <div class="flex flex-col items-center gap-1.5 mb-1">
-              <span class="w-4 h-4 rounded-full bg-purple-500 shadow-[0_0_8px_#A855F7]"></span>
-              <span class="w-4 h-4 rounded-full bg-indigo-500 shadow-[0_0_8px_#6366F1]"></span>
-              <span class="w-4 h-4 rounded-full bg-sky-400 shadow-[0_0_8px_#38BDF8]"></span>
-              <span class="w-4 h-4 rounded-full bg-emerald-500 shadow-[0_0_8px_#10B981]"></span>
-              <span class="w-4 h-4 rounded-full bg-yellow-400 shadow-[0_0_8px_#FACC15]"></span>
-              <span class="w-4 h-4 rounded-full bg-orange-500 shadow-[0_0_8px_#F97316]"></span>
-              <span class="w-4 h-4 rounded-full bg-red-500 shadow-[0_0_8px_#EF4444]"></span>
-            </div>
-            <svg class="w-28 h-14 text-amber-200/90" viewBox="0 0 120 60" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
-              <path d="M20 10 C18 32, 32 48, 52 52 L52 58"/>
-              <path d="M100 10 C102 32, 88 48, 68 52 L68 58"/>
-            </svg>
-            <span class="text-xs tracking-widest uppercase text-sky-200/80">Sanación en tus Manos</span>
-          </div>
+          <p class="text-center text-xs tracking-wider uppercase text-amber-200/85 mt-3 mb-1">
+            Acompañamiento en Constelaciones
+          </p>
         </div>
 
-      </div>
-
-      <!-- FASES DE LA LUNA -->
-      <div class="mt-14 pt-10 border-t border-white/10">
-        <p class="text-center text-xs uppercase tracking-[0.3em] text-sky-200/70 mb-6">Ciclos & Fases Lunares</p>
-        <div class="flex items-center justify-center gap-3 sm:gap-6 flex-wrap">
-          <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-slate-900 border border-slate-600" title="Luna Nueva"></div>
-          <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-slate-900 border border-slate-500 overflow-hidden relative" title="Luna Creciente">
-            <div class="w-full h-full rounded-full bg-amber-100 translate-x-2.5"></div>
-          </div>
-          <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-slate-900 border border-slate-500 overflow-hidden relative" title="Cuarto Creciente">
-            <div class="w-1/2 h-full bg-amber-100 ml-auto"></div>
-          </div>
-          <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-amber-100 border border-amber-200 overflow-hidden relative" title="Gibosa Creciente">
-            <div class="w-3 h-full bg-slate-900"></div>
-          </div>
-          <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-50 shadow-[0_0_20px_rgba(254,243,199,0.7)]" title="Luna Llena"></div>
-          <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-amber-100 border border-amber-200 overflow-hidden relative" title="Gibosa Menguante">
-            <div class="w-3 h-full bg-slate-900 ml-auto"></div>
-          </div>
-          <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-slate-900 border border-slate-500 overflow-hidden relative" title="Cuarto Menguante">
-            <div class="w-1/2 h-full bg-amber-100"></div>
-          </div>
-          <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-slate-900 border border-slate-500 overflow-hidden relative" title="Luna Menguante">
-            <div class="w-full h-full rounded-full bg-amber-100 -translate-x-2.5"></div>
-          </div>
-        </div>
       </div>
 
     </div>
 
-    <!-- MAR DE FONDO EN CAPAS (Todas las olas ancladas abajo sin franjas rectas) -->
+    <!-- MAR DE FONDO EN CAPAS -->
     <div class="relative w-full h-40 sm:h-52 mt-16 overflow-hidden">
-      <!-- Ola profunda trasera -->
       <svg class="absolute bottom-0 w-[115%] -left-[7%] h-36 sm:h-48 text-sky-900/75 animate-wave-slow" viewBox="0 0 1440 160" preserveAspectRatio="none" fill="currentColor">
         <path d="M0,40 C320,120 520,-15 820,55 C1100,125 1280,15 1440,50 L1440,160 L0,160 Z"/>
       </svg>
-      <!-- Ola turquesa intermedia -->
       <svg class="absolute bottom-0 w-[115%] -left-[7%] h-32 sm:h-40 text-teal-800/75 animate-wave-fast" viewBox="0 0 1440 160" preserveAspectRatio="none" fill="currentColor">
         <path d="M0,65 C280,5 580,130 900,55 C1160,5 1320,85 1440,65 L1440,160 L0,160 Z"/>
       </svg>
-      <!-- Ola de espuma color arena anclada al fondo -->
       <svg class="absolute bottom-0 w-[115%] -left-[7%] h-24 sm:h-32 text-sand animate-wave-slow" viewBox="0 0 1440 120" preserveAspectRatio="none" fill="currentColor">
         <path d="M0,55 C360,115 540,-10 780,55 C1020,115 1240,10 1440,55 L1440,120 L0,120 Z"/>
       </svg>
@@ -539,14 +525,12 @@
         </p>
       </div>
 
-      <!-- Botón Principal WhatsApp -->
       <div>
         <a href="https://wa.me/524491918546?text=Hola%20Diana,%20vengo%20de%20tu%20p%C3%A1gina%20web%20y%20me%20gustar%C3%ADa%20agendar%20una%20cita" target="_blank" class="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-base sm:text-lg shadow-lg hover:shadow-xl transition transform hover:-translate-y-0.5">
-          <span>WhatsApp</span>
+          <span>💬 Agenda tu cita (Solo WhatsApp)</span>
         </a>
       </div>
 
-      <!-- Redes Sociales (@Hijadelsol_y_delagua) -->
       <div class="flex flex-wrap justify-center gap-6 pt-4 text-sm font-medium text-stone-700">
         <a href="https://www.instagram.com/Hijadelsol_y_delagua" target="_blank" class="flex items-center gap-2 px-5 py-2.5 rounded-full bg-white border border-stone-200 hover:border-amber-500 transition shadow-sm">
           <span>📸 Instagram:</span>
@@ -566,7 +550,6 @@
 
   <!-- SCRIPTS DE INTERACTIVIDAD -->
   <script>
-    // 1. NAVBAR CAMALEÓNICA (Entra en "trance" oscuro al llegar a Constelación Familiar)
     const navbar = document.getElementById('main-navbar');
     const navBrandTitle = document.getElementById('nav-brand-title');
     const navBrandSub = document.getElementById('nav-brand-sub');
@@ -598,7 +581,6 @@
 
     observer.observe(cosmosSection);
 
-    // 2. RULETA INTERACTIVA DE LOS 7 CHAKRAS
     const chakras = [
       {
         name: "Chakra Raíz (Muladhara)",
